@@ -2,6 +2,8 @@
 
 A fast, native file manager for macOS that works like Windows File Explorer.
 
+![Cabinet showing a folder in the details view, with the Quick access sidebar, breadcrumb address bar and command bar](docs/screenshot.png)
+
 Cabinet is a small (about 1.3 MB) AppKit app with no dependencies. It reads folders straight from the file system (`getattrlistbulk`) and copies with APFS cloning, so big folders open instantly and same-disk copies take no time at all.
 
 ## What it does
